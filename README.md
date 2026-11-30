@@ -57,4 +57,4 @@ Include items S4, S2, RT5, RT4, and RT1 in the menu of the new store in 2027, pe
 - Figures are scaled to protect business data.
 
 ## Files
-- `menu-analysis.xlsx`: full workbook
+- `excel-menu-analysis.xlsx`: full workbook
